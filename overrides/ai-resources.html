@@ -1,0 +1,572 @@
+{% extends 'header_footer.html' %}
+
+{% block content %}
+
+<header>
+  <h1>AI for Bioinformatics</h1>
+  <p>Guidelines, workshops, tutorials and videos for researchers learning to use AI in the life sciences</p>
+</header>
+
+<br>
+<section>
+  <p>
+    This page is dedicated to providing resources relevant to the University of Melbourne's guidelines on using artificial intelligence (AI)
+    as well as a curated set of training on AI ethics, generative AI, machine learning, and deep learning for bioinformaticians and life scientists.
+    Please contact us for
+
+  </p>
+  <div class="notice notice--info" role="note">
+    <p>
+      <strong>Check University guidelines before you begin using AI for study and/or research.</strong> University guidance on AI is reviewed
+      regularly. Before using an AI tool with research data, read the
+      <a href="https://research.unimelb.edu.au/strengths/responsible-research/trusted-research/responsible-use-of-AI-in-research" target="_blank" rel="noopener">responsible use of AI in research</a>
+      guidance, and use a University-provided tool for confidential or identifiable data.
+    </p>
+  </div>
+  <p><em>Last reviewed: December 2026.</em></p>
+</section>
+
+<div id="ai-resources">
+
+<div class="filtered-listing-wrapper">
+  <form class="filtered-listing-select">
+    <fieldset class="left">
+      <legend>Filter by resource type</legend>
+
+      <!-- All -->
+      <div class="filtered-listing-tag">
+        <input checked="checked" class="checkbox" data-tag="all" id="ai0" name="f[resource_type]" type="checkbox">
+        <label for="ai0"><span>All</span></label>
+      </div>
+
+      <!-- Guidelines &amp; Policy -->
+      <div class="filtered-listing-tag">
+        <input class="checkbox" data-color="blue" data-tag="guideline" id="ai1" name="f[resource_type]" type="checkbox">
+        <label for="ai1"><span>Guidelines &amp; Policy</span></label>
+      </div>
+
+      <!-- Tools &amp; Platforms -->
+      <div class="filtered-listing-tag">
+        <input class="checkbox" data-color="silver" data-tag="tool" id="ai2" name="f[resource_type]" type="checkbox">
+        <label for="ai2"><span>Tools &amp; Platforms</span></label>
+      </div>
+
+      <!-- Workshops, Tutorials &amp; Courses -->
+      <div class="filtered-listing-tag">
+        <input class="checkbox" data-color="green" data-tag="workshop" id="ai3" name="f[resource_type]" type="checkbox">
+        <label for="ai3"><span>Workshops, Tutorials &amp; Courses</span></label>
+      </div>
+
+      <!-- Videos &amp; Webinars -->
+      <div class="filtered-listing-tag">
+        <input class="checkbox" data-color="bronze" data-tag="video" id="ai5" name="f[resource_type]" type="checkbox">
+        <label for="ai5"><span>Videos &amp; Webinars</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="right">
+      <legend class="screenreaders-only">Filter by topic</legend>
+      <label for="ai-topic-select">Filter by topic</label>
+      <div>
+        <select class="clear" id="ai-topic-select" name="f[topic]">
+          <option value="-1">All topics</option>
+          <option value="uom-research">UoM guidelines: AI in research</option>
+          <option value="uom-study-tools">UoM guidelines: study, teaching and approved tools</option>
+          <option value="policy">University policies and national frameworks</option>
+          <option value="ethics">Ethics and responsible AI</option>
+          <option value="getting-started">Getting started with AI and generative AI</option>
+          <option value="machine-learning">Machine learning</option>
+          <option value="deep-learning">Deep learning</option>
+          <option value="agentic">Agentic AI and large language models</option>
+          <option value="find-more">Find more training</option>
+        </select>
+      </div>
+    </fieldset>
+  </form>
+</div>
+
+<div>
+<div class="filtered-listing-section clearfix" data-section="uom-research">
+  <div class="aside">
+    <h2>UoM guidelines: AI in research</h2>
+    <p>
+      Start here. The University&#x27;s rules for using AI and other digital assistance tools in research, including theses, publications and human research ethics.
+    </p>
+  </div>
+  <div class="bside">
+    <ul class="filtered-listing-grid">
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.unimelb.edu.au/ai" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>AI at Melbourne: guidelines and resources hub</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.unimelb.edu.au/ai/university-of-melbourne-ai-principles" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>University of Melbourne AI principles</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.unimelb.edu.au/ai/home/governance-and-ai-principles" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>AI governance</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.unimelb.edu.au/ai/home/research-and-research-training" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>AI in research and research training (overview)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://gradresearch.unimelb.edu.au/preparing-my-thesis/graduate-researchers-and-digital-assistance-tools" target="_blank" rel="noopener">
+          Graduate Research Hub · Guidelines &amp; Policy
+          <strong>Using AI as a graduate researcher</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://students.unimelb.edu.au/academic-skills/graduate-research-services/genai-for-graduate-researchers-faqs" target="_blank" rel="noopener">
+          Academic Skills · Guidelines &amp; Policy
+          <strong>Writing with GenAI for graduate researchers: FAQs</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://research.unimelb.edu.au/__data/assets/pdf_file/0004/5273509/AI-in-RandRT-at-UoM-Report-final.pdf" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>AI in research and research training: discussion paper (PDF)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://research.unimelb.edu.au/strengths/responsible-research/trusted-research/publication-and-authorship-guidelines" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>Publication and authorship guidelines</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://gateway.research.unimelb.edu.au/funding-contracts-and-ethics/ethics-and-integrity/research-integrity/responsible-practice-resources/ai-and-research-integrity" target="_blank" rel="noopener">
+          Research Gateway (login required) · Guidelines &amp; Policy
+          <strong>AI and research integrity</strong>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<hr>
+<div class="filtered-listing-section clearfix" data-section="uom-study-tools">
+  <div class="aside">
+    <h2>UoM guidelines: study, teaching and approved tools</h2>
+    <p>
+      Guidance on acknowledging and referencing AI, academic integrity, and the AI tools the University provides for working with University data.
+    </p>
+  </div>
+  <div class="bside">
+    <ul class="filtered-listing-grid">
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.unimelb.edu.au/ai/home/staff" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>AI guidance for staff</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.unimelb.edu.au/ai/home/students" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>AI guidance for students</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="tool">
+        <a href="https://www.unimelb.edu.au/ai/home/staff/genai-decision-making-tool" target="_blank" rel="noopener">
+          University of Melbourne (staff) · Tools &amp; Platforms
+          <strong>GenAI decision-making tool</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="tool">
+        <a href="https://www.unimelb.edu.au/ai/home/staff/gen-ai-tools" target="_blank" rel="noopener">
+          University of Melbourne · Tools &amp; Platforms
+          <strong>University GenAI tools: SparkAI, Microsoft Copilot and Zoom AI</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="tool">
+        <a href="https://spark.unimelb.edu.au/" target="_blank" rel="noopener">
+          University of Melbourne · Tools &amp; Platforms
+          <strong>SparkAI (secure GenAI platform)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://academicintegrity.unimelb.edu.au/plagiarism-and-collusion/artificial-intelligence-tools-and-technologies/advice-for-students-regarding-turnitin-and-ai-writing-detection" target="_blank" rel="noopener">
+          Academic Integrity · Guidelines &amp; Policy
+          <strong>Advice for students regarding Turnitin and AI writing detection</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://academicintegrity.unimelb.edu.au/plagiarism-and-collusion/advice-for-students-regarding-translation-and-editing-tools" target="_blank" rel="noopener">
+          Academic Integrity · Guidelines &amp; Policy
+          <strong>Advice on translation and editing tools</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://students.unimelb.edu.au/academic-skills/resources/academic-integrity/acknowledging-AI-tools-and-technologies" target="_blank" rel="noopener">
+          Academic Skills · Guidelines &amp; Policy
+          <strong>Acknowledging AI tools and technologies</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://copyright.unimelb.edu.au/shared/using-copyright-material/ai-and-copyright" target="_blank" rel="noopener">
+          Copyright Office · Guidelines &amp; Policy
+          <strong>AI and copyright</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://students.unimelb.edu.au/academic-skills/resources/study-skills/learning-with-genai" target="_blank" rel="noopener">
+          Academic Skills · Workshops, Tutorials &amp; Courses
+          <strong>Learning with GenAI</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.unimelb.edu.au/ai/home/staff/teaching-and-learning" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>AI in teaching and learning (staff)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://melbourne-cshe.unimelb.edu.au/resources/teaching-learning-and-assessment/ai-in-teaching-and-learning" target="_blank" rel="noopener">
+          Melbourne CSHE · Guidelines &amp; Policy
+          <strong>FAQs: generative AI in teaching and learning</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://about.unimelb.edu.au/education-melbourne/assuring-learning-at-melbourne" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>Assuring learning at Melbourne</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.unimelb.edu.au/ai/home/staff/brand-guidelines-for-genai" target="_blank" rel="noopener">
+          University of Melbourne · Guidelines &amp; Policy
+          <strong>Brand guidelines for GenAI</strong>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<hr>
+<div class="filtered-listing-section clearfix" data-section="policy">
+  <div class="aside">
+    <h2>University policies and national frameworks</h2>
+    <p>
+      The policies the University&#x27;s AI guidance points to, plus the national codes and funder statements that apply to Australian research.
+    </p>
+  </div>
+  <div class="bside">
+    <ul class="filtered-listing-grid">
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://policy.unimelb.edu.au/MPF1318" target="_blank" rel="noopener">
+          UoM Policy Library · Guidelines &amp; Policy
+          <strong>Responsible Conduct of Research Policy (MPF1318)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://policy.unimelb.edu.au/MPF1181" target="_blank" rel="noopener">
+          UoM Policy Library · Guidelines &amp; Policy
+          <strong>Authorship Policy (MPF1181)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://policy.unimelb.edu.au/MPF1385" target="_blank" rel="noopener">
+          UoM Policy Library · Guidelines &amp; Policy
+          <strong>Human Research Ethics and Safeguards Policy (MPF1385)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://policy.unimelb.edu.au/MPF1104" target="_blank" rel="noopener">
+          UoM Policy Library · Guidelines &amp; Policy
+          <strong>Privacy Policy (MPF1104)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://policy.unimelb.edu.au/MPF1270" target="_blank" rel="noopener">
+          UoM Policy Library · Guidelines &amp; Policy
+          <strong>Security Policy (MPF1270)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.nhmrc.gov.au/about-us/publications/australian-code-responsible-conduct-research-2018" target="_blank" rel="noopener">
+          NHMRC · Guidelines &amp; Policy
+          <strong>Australian Code for the Responsible Conduct of Research (2018)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.arc.gov.au/news-and-publications/publications/arc-nhmrc-joint-statement-generative-ai-use" target="_blank" rel="noopener">
+          ARC and NHMRC · Guidelines &amp; Policy
+          <strong>Joint statement on the use of generative AI</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.arc.gov.au/news-and-publications/publications/policy-use-generative-artificial-intelligence-arcs-grants-programs-2026" target="_blank" rel="noopener">
+          ARC · Guidelines &amp; Policy
+          <strong>Policy on use of generative AI in the ARC&#x27;s grants programs</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products" target="_blank" rel="noopener">
+          OAIC · Guidelines &amp; Policy
+          <strong>Privacy and commercially available AI products</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="guideline">
+        <a href="https://www.industry.gov.au/publications/australias-artificial-intelligence-ethics-principles/australias-ai-ethics-principles" target="_blank" rel="noopener">
+          Australian Government (DISR) · Guidelines &amp; Policy
+          <strong>Australia&#x27;s AI Ethics Principles</strong>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<hr>
+<div class="filtered-listing-section clearfix" data-section="ethics">
+  <div class="aside">
+    <h2>Ethics and responsible AI</h2>
+    <p>
+      Courses and communities on the ethical, legal and social sides of AI, and on using it responsibly and reproducibly in bioinformatics.
+    </p>
+  </div>
+  <div class="bside">
+    <ul class="filtered-listing-grid">
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://catalog.lms.unimelb.edu.au/browse/communities/courses/introduction-to-genai" target="_blank" rel="noopener">
+          University of Melbourne · Workshops, Tutorials &amp; Courses
+          <strong>Introduction to GenAI (LMS module)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://study.unimelb.edu.au/find/microcredentials/introduction-to-the-ethics-of-artificial-intelligence/" target="_blank" rel="noopener">
+          University of Melbourne (CAIDE) · Workshops, Tutorials &amp; Courses
+          <strong>Introduction to the Ethics of Artificial Intelligence (micro-credential)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://www.unimelb.edu.au/caide/study" target="_blank" rel="noopener">
+          University of Melbourne (CAIDE) · Workshops, Tutorials &amp; Courses
+          <strong>CAIDE study options and Research Academy</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="tool">
+        <a href="https://unimelb.edu.au/caide" target="_blank" rel="noopener">
+          University of Melbourne · Tools &amp; Platforms
+          <strong>Centre for AI and Digital Ethics (CAIDE)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="video">
+        <a href="https://bioinformatics.ccr.cancer.gov/btep/seminar/Generative+AI+in+Bioinformatics" target="_blank" rel="noopener">
+          NCI BTEP (USA) · Videos &amp; Webinars
+          <strong>Generative AI in Bioinformatics seminar series (incl. responsible use and reproducibility)</strong>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<hr>
+<div class="filtered-listing-section clearfix" data-section="getting-started">
+  <div class="aside">
+    <h2>Getting started with AI and generative AI</h2>
+    <p>
+      Introductory workshops, webinars and seminar series for life scientists who are new to AI or want to use generative AI tools well.
+    </p>
+  </div>
+  <div class="bside">
+    <ul class="filtered-listing-grid">
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://mdhs.unimelb.edu.au/research/research-training/initiatives/mdhs-ai-education-series" target="_blank" rel="noopener">
+          MDHS, University of Melbourne · Workshops, Tutorials &amp; Courses
+          <strong>MDHS AI Education Series (workshops and on-demand recordings)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="tool">
+        <a href="https://mdhs.unimelb.edu.au/research/ai/research-ai-training-and-resources" target="_blank" rel="noopener">
+          MDHS, University of Melbourne · Tools &amp; Platforms
+          <strong>Research AI training and resources (MDHS hub)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://www.unimelb.edu.au/mdap/community/ai-in-research" target="_blank" rel="noopener">
+          MDAP, University of Melbourne · Workshops, Tutorials &amp; Courses
+          <strong>AI in Research Brown Bag series</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://pmcc-bioinformaticscore.github.io/AI_Beyond_Omics_Workshop" target="_blank" rel="noopener">
+          Peter MacCallum Cancer Centre · Workshops, Tutorials &amp; Courses
+          <strong>AI Beyond Omics workshop</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://zenodo.org/records/21269983" target="_blank" rel="noopener">
+          Australian BioCommons · Workshops, Tutorials &amp; Courses
+          <strong>Generative AI Essentials for Life Sciences (2026 materials)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="video">
+        <a href="https://zenodo.org/records/15110330" target="_blank" rel="noopener">
+          Australian BioCommons · Videos &amp; Webinars
+          <strong>Deciphering AI for the Life Sciences (webinar materials)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="video">
+        <a href="https://www.biocommons.org.au/events/ai4lifescientists" target="_blank" rel="noopener">
+          Australian BioCommons · Videos &amp; Webinars
+          <strong>A practical guide to AI tools for life scientists (webinar)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="video">
+        <a href="https://zenodo.org/records/20076842" target="_blank" rel="noopener">
+          Australian BioCommons · Videos &amp; Webinars
+          <strong>Future of AI in Life Sciences (webinar materials)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://carpentries-incubator.github.io/data-science-ai-senior-researchers/aio/index.html" target="_blank" rel="noopener">
+          The Carpentries Incubator · Workshops, Tutorials &amp; Courses
+          <strong>Introduction to Data Science and AI for senior researchers</strong>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<hr>
+<div class="filtered-listing-section clearfix" data-section="machine-learning">
+  <div class="aside">
+    <h2>Machine learning</h2>
+    <p>
+      Hands-on introductions to supervised and unsupervised learning, model evaluation and common pitfalls, mostly with life science data.
+    </p>
+  </div>
+  <div class="bside">
+    <ul class="filtered-listing-grid">
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://zenodo.org/records/17548074" target="_blank" rel="noopener">
+          Australian BioCommons (UoM trainers) · Workshops, Tutorials &amp; Courses
+          <strong>Machine Learning in the Life Sciences (2025 materials)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://github.com/bwgoudey/IntroMLforLifeScienceWorkshopR" target="_blank" rel="noopener">
+          Australian BioCommons (UoM trainers) · Workshops, Tutorials &amp; Courses
+          <strong>Machine Learning in the Life Sciences: slides and Colab notebook</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://zenodo.org/records/14676360" target="_blank" rel="noopener">
+          Australian BioCommons and Melbourne Bioinformatics · Workshops, Tutorials &amp; Courses
+          <strong>Machine Learning in the Life Sciences (2024 materials)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://zenodo.org/records/14545612" target="_blank" rel="noopener">
+          Australian BioCommons · Workshops, Tutorials &amp; Courses
+          <strong>Introduction to Machine Learning in R: from data to knowledge</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://sydney-informatics-hub.github.io/lessons_mlr_tidymodels" target="_blank" rel="noopener">
+          Sydney Informatics Hub · Workshops, Tutorials &amp; Courses
+          <strong>Machine learning with R and the tidyverse</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://sydney-informatics-hub.github.io/190408_MLpy" target="_blank" rel="noopener">
+          Sydney Informatics Hub · Workshops, Tutorials &amp; Courses
+          <strong>Introduction to machine learning in Python</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="video">
+        <a href="https://youtu.be/dMwHFhKWRRI" target="_blank" rel="noopener">
+          Sydney Informatics Hub · Videos &amp; Webinars
+          <strong>Machine learning workshop series: module 1 (YouTube)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://monashdatafluency.github.io/workshops/intro_to_machine_learning" target="_blank" rel="noopener">
+          Monash Data Fluency · Workshops, Tutorials &amp; Courses
+          <strong>Introduction to machine learning</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://github.com/carpentries-incubator/ml4bio-workshop" target="_blank" rel="noopener">
+          The Carpentries Incubator · Workshops, Tutorials &amp; Courses
+          <strong>Machine Learning for Biologists (ML4Bio)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://training.galaxyproject.org/training-material/learning-pathways/machine-learning.html" target="_blank" rel="noopener">
+          Galaxy Training Network · Workshops, Tutorials &amp; Courses
+          <strong>Machine learning learning pathway</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://www.ebi.ac.uk/training/materials/data-science-for-life-scientists-materials-2026" target="_blank" rel="noopener">
+          EMBL-EBI · Workshops, Tutorials &amp; Courses
+          <strong>Data science for life scientists (2026 course materials)</strong>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<hr>
+<div class="filtered-listing-section clearfix" data-section="deep-learning">
+  <div class="aside">
+    <h2>Deep learning</h2>
+    <p>
+      Neural networks, from first principles to generative models and protein language models applied to biological data.
+    </p>
+  </div>
+  <div class="bside">
+    <ul class="filtered-listing-grid">
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://github.com/melbintgen/deep-learning-for-scRNAseq" target="_blank" rel="noopener">
+          University of Melbourne (Melbourne Integrative Genomics) · Workshops, Tutorials &amp; Courses
+          <strong>Generative deep learning models for scRNA-seq data analysis</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://bridges.monash.edu/articles/code/Introduction_to_Deep_Learning_and_TensorFlow_-_Training_Material/13100519" target="_blank" rel="noopener">
+          Monash Data Science and AI Platform · Workshops, Tutorials &amp; Courses
+          <strong>Introduction to Deep Learning and TensorFlow (materials)</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://carpentries-lab.github.io/deep-learning-intro" target="_blank" rel="noopener">
+          The Carpentries Lab · Workshops, Tutorials &amp; Courses
+          <strong>Introduction to Deep Learning</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="workshop">
+        <a href="https://training.galaxyproject.org/training-material/topics/statistics/tutorials/intro_deep_learning/tutorial.html" target="_blank" rel="noopener">
+          Galaxy Training Network · Workshops, Tutorials &amp; Courses
+          <strong>Introduction to deep learning</strong>
+        </a>
+      </li>
+      <li class="filtered-listing-item" data-tag="video">
+        <a href="https://introtodeeplearning.com/" target="_blank" rel="noopener">
+          MIT · Videos &amp; Webinars
+          <strong>MIT 6.S191: Introduction to Deep Learning (lectures and labs)</strong>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+
+</div>
+
+</div>
+
+<br>
+<p><i>Generative AI tools assisted in the creation and formatting of this content; it has been reviewed and approved by University staff.</i></p>
+
+{% endblock %}
